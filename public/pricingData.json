@@ -1,0 +1,48 @@
+[
+  {
+    "id": 1,
+    "name": "Basic",
+    "price": "$29/month",
+    "info": "Perfect for beginners who want access to the gym equipment.",
+    "features": [
+      "Access to gym equipment",
+      "Locker room access",
+      "1 free fitness assessment",
+      "Open gym hours only",
+      "Access to water and towels",
+      "Access to cardio machines",
+      "Access to free weights"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard",
+    "price": "$49/month",
+    "info": "Ideal for regular members with group classes included.",
+    "features": [
+      "All Basic benefits",
+      "Unlimited group classes (Yoga, Zumba, HIIT)",
+      "Free nutrition guide",
+      "Access to sauna & steam room",
+      "1 guest pass per month",
+      "Priority booking for classes",
+      "Access to stretching & functional training areas"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium",
+    "price": "$79/month",
+    "info": "For fitness enthusiasts who want everything included.",
+    "features": [
+      "All Standard benefits",
+      "Personal trainer (2 sessions/month)",
+      "24/7 gym access",
+      "Premium support & diet plan",
+      "Discount on supplements & merchandise",
+      "Advanced fitness assessment every month",
+      "Access to VIP lounge",
+      "Priority access to special workshops & events"
+    ]
+  }
+]
